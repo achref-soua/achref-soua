@@ -1,5 +1,5 @@
 {
-  "githubUpdatedAt": "2026-12-21T15:22:57.518Z",
+  "githubUpdatedAt": "2026-12-22T14:01:09.603Z",
   "user": {
     "public_repos": 15,
     "followers": 4
@@ -100,7 +100,7 @@
       "html_url": "https://github.com/achref-soua/helio",
       "description": "The open-source growth platform — AI-native marketing automation: CDP, segmentation, cross-channel journeys, email, analytics. Self-hostable, data-sovereign.",
       "language": "TypeScript",
-      "updated_at": "2026-12-02T03:07:12Z",
+      "updated_at": "2026-12-22T13:25:29Z",
       "stargazers_count": 24,
       "forks_count": 4,
       "fork": false
@@ -156,7 +156,7 @@
       "fork": false
     }
   ],
-  "mediumUpdatedAt": "2026-12-21T15:22:57.518Z",
+  "mediumUpdatedAt": "2026-12-22T14:01:09.603Z",
   "medium": [
     {
       "title": "Quiver, Part 5: Beyond Search: RAG, Ops, and Scaling Out Without Breaking a Promise",
